@@ -1,0 +1,32 @@
+{
+  "manifest_version": 2,
+  "name": "Pomodoro Timer",
+  "version": "1.0.0",
+  "description": "Pomodoro timer with configurable work and break sessions, motivational quotes, break tips, and a gentle bong alert.",
+  "icons": {
+    "48": "icon.png"
+  },
+  "browser_action": {
+    "default_title": "Pomodoro Timer",
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  },
+  "background": {
+    "scripts": ["background.js"],
+    "persistent": true
+  },
+  "permissions": ["notifications"],
+  "content_security_policy": "script-src 'self'; object-src 'self';",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "pomofirefox@example.com",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    },
+    "gecko_android": {
+      "strict_min_version": "142.0"
+    }
+  }
+}

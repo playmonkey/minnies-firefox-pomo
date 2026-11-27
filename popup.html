@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Pomodoro Timer</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div id="time">15:00</div>
+
+  <div class="row">
+    <label for="work-minutes">Work (minutes):</label>
+    <select id="work-minutes">
+      <option value="15">15</option>
+      <option value="25">25</option>
+      <option value="35">35</option>
+      <option value="45">45</option>
+    </select>
+    <button id="start-work" type="button">Start work</button>
+  </div>
+
+  <div class="row">
+    <label for="break-minutes">Break (minutes):</label>
+    <select id="break-minutes">
+      <option value="5">5</option>
+      <option value="10">10</option>
+      <option value="15">15</option>
+      <option value="25">25</option>
+    </select>
+    <button id="start-break" type="button">Start break</button>
+  </div>
+
+  <div class="actions">
+    <button id="reset" type="button">Reset</button>
+    <button id="exit" type="button">Exit</button>
+  </div>
+
+  <pre id="message"></pre>
+
+  <script src="popup.js"></script>
+</body>
+</html>
